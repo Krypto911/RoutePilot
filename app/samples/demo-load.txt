@@ -1,0 +1,11 @@
+origin: Fictional Cedar Yard
+destination: Fictional Lantern Depot
+equipment: Fictional dry van
+loadReference: SYNTHETIC-DEMO-09
+pickupAt: 2026-10-01T09:00
+pickupTimezone: America/Chicago
+deliveryAt: 2026-10-02T14:00
+deliveryTimezone: America/Chicago
+weight: 12000
+notes: Synthetic sample only; invented load details for local review, not dispatch instructions. Fixture prepared 2026-09-29.
+stops: []

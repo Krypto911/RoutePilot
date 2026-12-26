@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["outcome", "checks"],
+  "properties": {
+    "outcome": {"type": "string", "enum": ["complete", "retryable", "approval_required", "blocked"]},
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "passed"],
+        "properties": {"id": {"type": "string"}, "passed": {"type": "boolean"}}
+      }
+    }
+  }
+}

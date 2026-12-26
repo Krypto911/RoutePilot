@@ -1,0 +1,64 @@
+<!doctype html>
+<!--
+The contents of this file are subject to the Common Public Attribution License Version
+1.0 (the “License”); you may not use this file except in compliance with the License.
+You may obtain a copy of the License at https://opensource.org/license/CPAL-1.0. The
+License is based on the Mozilla Public License Version 1.1 but Sections 14 and 15 have
+been added to cover use of software over a computer network and provide for limited
+attribution for the Original Developer. In addition, Exhibit A has been modified to be
+consistent with Exhibit B.
+Software distributed under the License is distributed on an “AS IS” basis, WITHOUT
+WARRANTY OF ANY KIND, either express or implied. See the License for the specific
+language governing rights and limitations under the License.
+The Original Code is RoutePilot.
+The Initial Developer of the Original Code is Krypto911. All portions of the code
+written by Krypto911 are Copyright (c) 2026 Krypto911. All Rights Reserved.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#073B6D">
+    <title>RoutePilot · Synthetic prototype</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="icon" type="image/png" href="./assets/favicon.png">
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#dashboard" aria-label="RoutePilot Dashboard">
+          <img class="brand-logo" src="./assets/routepilot-logo.png" alt="RoutePilot">
+        </a>
+        <p class="sidebar-label">WORKSPACE</p>
+        <nav id="navigation" aria-label="Main navigation">
+          <a href="#dashboard" aria-current="page">Dashboard</a>
+          <a href="#trip">Trip</a>
+          <a href="#nearby-stops">Nearby Stops</a>
+          <a href="#hos">HOS · Manual clocks</a>
+          <a href="#assistant">Assistant</a>
+          <a href="#documents">Documents</a>
+          <a href="#settings">Settings</a>
+        </nav>
+        <div class="sidebar-note"><strong>Plan while safely stopped.</strong><p>This prototype is not a navigation or compliance tool.</p></div>
+      </aside>
+      <div class="workspace">
+        <header class="topbar">
+          <a class="header-brand" href="#dashboard" aria-label="RoutePilot Dashboard"><img src="./assets/routepilot-logo.png" alt="RoutePilot"></a>
+          <a class="creator" href="https://github.com/Krypto911" rel="noreferrer">RoutePilot created by Krypto911 <small>© 2026 Krypto911</small></a>
+          <span><span class="status-dot" aria-hidden="true"></span> Synthetic workspace · Test data only</span>
+        </header>
+        <p id="connection-status" class="notice" role="status" hidden></p>
+        <main id="main" tabindex="-1" aria-busy="true">
+          <div id="view"><h1>Loading your workspace…</h1><p role="status">Preparing the local application. No provider connection is needed.</p></div>
+        </main>
+        <p id="action-status" class="action-status" role="status" aria-live="polite"></p>
+        <div id="app-error" class="notice error" role="alert" hidden></div>
+        <noscript><p class="notice error">JavaScript is required for this local prototype. Enable JavaScript and reload to open the workspace. No data has been loaded.</p></noscript>
+        <footer>Fictional data only. No verified truck routing, live parking or current fuel prices. <a href="https://github.com/Krypto911/RoutePilot" rel="noreferrer">Source code · CPAL 1.0</a></footer>
+      </div>
+    </div>
+  </body>
+</html>

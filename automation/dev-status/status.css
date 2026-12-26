@@ -1,0 +1,16 @@
+/*
+The contents of this file are subject to the Common Public Attribution License Version
+1.0 (the “License”); you may not use this file except in compliance with the License.
+You may obtain a copy of the License at https://opensource.org/license/CPAL-1.0. The
+License is based on the Mozilla Public License Version 1.1 but Sections 14 and 15 have
+been added to cover use of software over a computer network and provide for limited
+attribution for the Original Developer. In addition, Exhibit A has been modified to be
+consistent with Exhibit B.
+Software distributed under the License is distributed on an “AS IS” basis, WITHOUT
+WARRANTY OF ANY KIND, either express or implied. See the License for the specific
+language governing rights and limitations under the License.
+The Original Code is RoutePilot.
+The Initial Developer of the Original Code is Krypto911. All portions of the code
+written by Krypto911 are Copyright (c) 2026 Krypto911. All Rights Reserved.
+*/
+:root{font:16px/1.5 system-ui,sans-serif;color:#18372f;background:#f3f6f3}*{box-sizing:border-box}body{margin:0}header,main{max-width:1200px;margin:auto;padding:24px}header{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1}h2{margin-top:0}.eyebrow{letter-spacing:.13em;font-size:.8rem;font-weight:700}section{background:#fff;border:1px solid #d5dfd8;border-radius:12px;padding:24px;margin:24px 0}.badge{display:inline-block;border-radius:6px;background:#edf0ee;padding:5px 9px;font-size:.8rem;font-weight:700}.verified_complete,.connected{color:#0c603e;background:#e4f5ea}.in_progress{background:#e3efff;color:#234f83}.awaiting_review{background:#f4eddb;color:#765209}.blocked,.warning{color:#8b2e20;background:#fff0ea}.warning{padding:8px;border-radius:6px}.muted{font-size:.85rem;color:#526259}.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}article{border:1px solid #d5dfd8;padding:16px;border-radius:8px}a{color:#145741;font-weight:650;display:inline-block;padding:10px 0;min-height:44px}button{font:inherit;min-height:44px;padding:8px 18px;background:#174d3d;color:#fff;border:0;border-radius:6px;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid #bd6117;outline-offset:4px}dl{display:grid;grid-template-columns:minmax(130px,1fr) 3fr;gap:8px 20px}dt{font-weight:650}dd{margin:0}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:720px;text-align:left}caption{text-align:left;padding-bottom:12px;color:#526259}th,td{padding:14px 10px;border-bottom:1px solid #e0e6e2;vertical-align:top}td p:first-child{margin-top:0}th{font-size:.85rem}li{margin:8px 0}@media(max-width:600px){header,main{padding:16px}section{padding:16px}dl{grid-template-columns:1fr}dd{margin-bottom:8px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}

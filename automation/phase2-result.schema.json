@@ -1,0 +1,162 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "outcome",
+    "checks",
+    "role",
+    "task_id",
+    "stage",
+    "decision",
+    "diff_sha256",
+    "changed_files",
+    "findings",
+    "blocker"
+  ],
+  "properties": {
+    "outcome": {
+      "type": "string",
+      "enum": [
+        "complete",
+        "retryable",
+        "blocked",
+        "approval_required"
+      ]
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "passed"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "passed": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "coordinator",
+        "interface",
+        "data",
+        "assistant_voice",
+        "quality"
+      ]
+    },
+    "task_id": {
+      "type": "string",
+      "pattern": "^P2-0[1-8]$"
+    },
+    "stage": {
+      "type": "string",
+      "enum": [
+        "intake",
+        "coding",
+        "peer_review",
+        "integration_review"
+      ]
+    },
+    "decision": {
+      "type": "string",
+      "enum": [
+        "ready",
+        "approve",
+        "reject",
+        "blocked"
+      ]
+    },
+    "diff_sha256": {
+      "type": "string"
+    },
+    "changed_files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "findings": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "file",
+          "category",
+          "detail"
+        ],
+        "properties": {
+          "file": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "correctness",
+              "privacy",
+              "accessibility",
+              "scope",
+              "tests",
+              "limitation"
+            ]
+          },
+          "detail": {
+            "type": "string",
+            "maxLength": 500
+          }
+        }
+      }
+    },
+    "blocker": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "category",
+        "operation",
+        "detail"
+      ],
+      "properties": {
+        "category": {
+          "type": "string",
+          "enum": [
+            "none",
+            "approval",
+            "authentication",
+            "usage_limit",
+            "sandbox",
+            "resources",
+            "ownership",
+            "unknown"
+          ]
+        },
+        "operation": {
+          "type": "string",
+          "enum": [
+            "none",
+            "assigned_file_edit",
+            "outside_assigned_files",
+            "network_access",
+            "package_install",
+            "credential_change",
+            "deployment",
+            "shell_command",
+            "unknown"
+          ]
+        },
+        "detail": {
+          "type": "string",
+          "maxLength": 500
+        }
+      }
+    }
+  }
+}
